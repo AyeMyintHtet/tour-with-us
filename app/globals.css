@@ -1,0 +1,70 @@
+@import "tailwindcss";
+
+:root {
+  --background: #fbf8f1;
+  --foreground: #1f261f;
+  --muted: #746f65;
+  --forest: #1d2a24;
+  --moss: #6d7b54;
+  --gold: #c79a46;
+  --linen: #f4ecdc;
+  --clay: #b0664f;
+  --font-display: Georgia, "Times New Roman", serif;
+  --font-sans: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+html {
+  scroll-behavior: auto;
+  scroll-padding-top: 5.5rem;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+}
+
+button,
+input,
+textarea {
+  font: inherit;
+}
+
+::selection {
+  background: rgba(199, 154, 70, 0.28);
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.text-balance {
+  text-wrap: balance;
+}
+
+.sharp-section {
+  clip-path: polygon(0 0, 100% 1.25rem, 100% 100%, 0 calc(100% - 1.25rem));
+}
+
+.sharp-section-top {
+  clip-path: polygon(0 1.25rem, 100% 0, 100% 100%, 0 100%);
+}
+
+.sharp-section-bottom {
+  clip-path: polygon(0 0, 100% 0, 100% calc(100% - 1.25rem), 0 100%);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+  }
+}

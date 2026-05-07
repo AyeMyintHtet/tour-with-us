@@ -1,0 +1,191 @@
+{
+  "metadata": {
+    "home": {
+      "title": "TOUR-With-Us | Private Luxury Tour Packages",
+      "description": "Discover private yacht charters, cultural immersions, wellness retreats, and bespoke luxury tour packages with TOUR-With-Us."
+    },
+    "tour": {
+      "suffix": "Luxury Tour Package",
+      "descriptionFallback": "Reserve a private luxury tour package with TOUR-With-Us."
+    }
+  },
+  "navigation": {
+    "home": "TOUR-With-Us",
+    "destinations": "Destinations",
+    "services": "Services",
+    "process": "Process",
+    "contact": "Contact",
+    "reserve": "Reserve"
+  },
+  "home": {
+    "hero": {
+      "eyebrow": "Private luxury tour design",
+      "title": "Bespoke journeys for travelers who value access, privacy, and beauty.",
+      "description": "TOUR-With-Us creates polished private itineraries with immersive photography-worthy places, vetted hosts, and a booking flow built for fast travel team response.",
+      "primaryAction": "Explore packages",
+      "secondaryAction": "Plan privately",
+      "availability": "Private allocations open",
+      "response": "TOUR-With-Us reply within 24 hours"
+    },
+    "trust": {
+      "label": "Designed for high-end travelers",
+      "title": "Service standards that shape every TOUR-With-Us journey.",
+      "description": "Each standard is designed to make the trip feel private, hosted, and calmly paced before the traveler even reaches the destination.",
+      "items": [
+        {
+          "title": "Private Departures",
+          "description": "Your group travels without mixed guests. Departure windows, route timing, and privacy buffers are shaped around your party.",
+          "detail": "Best for families, couples, executives, and guests who want a quiet itinerary without joining public group schedules.",
+          "image": "https://images.unsplash.com/photo-1500534623283-312aade485b7?auto=format&fit=crop&w=1400&q=85",
+          "alt": "Private boat crossing calm coastal water for a secluded departure"
+        },
+        {
+          "title": "Vetted Local Hosts",
+          "description": "Hosts are selected for local context, language comfort, etiquette awareness, and access to experiences that need trust.",
+          "detail": "This turns visits into interpreted moments: temple customs, market introductions, atelier access, and cultural pacing.",
+          "image": "https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?auto=format&fit=crop&w=1400&q=85",
+          "alt": "Traditional temple garden that benefits from thoughtful local hosting"
+        },
+        {
+          "title": "VIP Transfers",
+          "description": "Transfers are planned as part of the journey: private vehicle routing, luggage handling, port or hotel coordination, and calm arrival windows.",
+          "detail": "The goal is to remove the rough edges between airport, hotel, marina, rail station, and private experience points.",
+          "image": "https://images.unsplash.com/photo-1540541338287-41700207dee6?auto=format&fit=crop&w=1400&q=85",
+          "alt": "Luxury resort arrival setting surrounded by tropical landscape"
+        },
+        {
+          "title": "Flexible Pacing",
+          "description": "The itinerary includes room for weather, rest, golden-hour photography, meal preferences, and slower cultural moments.",
+          "detail": "Instead of rushing through stops, the schedule keeps optional pauses and alternate routes ready.",
+          "image": "https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1400&q=85",
+          "alt": "Open mountain valley representing flexible travel pacing"
+        }
+      ]
+    },
+    "featured": {
+      "eyebrow": "Signature packages",
+      "title": "Tour packages with a quieter kind of luxury.",
+      "description": "Each itinerary balances cinematic scenery, personal hosting, and a reservation path that keeps the experience direct."
+    },
+    "services": {
+      "eyebrow": "TOUR-With-Us travel",
+      "title": "Every journey is shaped around access, timing, and discretion.",
+      "description": "The interface follows the same service philosophy as the product: fewer distractions, sharper content hierarchy, and immediate paths to booking or private planning.",
+      "imageAlt": "Luxury resort pool with warm evening light and tropical landscape",
+      "items": [
+        {
+          "title": "Access before volume",
+          "description": "Packages emphasize private entrances, hosted experiences, and thoughtful pacing instead of crowded checklists."
+        },
+        {
+          "title": "Clear commercial flow",
+          "description": "Prices, capacity, duration, and availability are visible before the traveler opens the booking form."
+        },
+        {
+          "title": "Editorial confidence",
+          "description": "Large photography, serif headings, and restrained spacing create an atmosphere that fits premium travel."
+        }
+      ]
+    },
+    "process": {
+      "eyebrow": "How it works",
+      "title": "A simple reservation path for complex trips.",
+      "description": "The product keeps the sales journey direct while leaving room for personalized planning.",
+      "steps": [
+        {
+          "title": "Choose a package",
+          "description": "Review availability, pricing, guest count, highlights, and included amenities."
+        },
+        {
+          "title": "Request your date",
+          "description": "Send a preferred travel date and group size through the booking panel."
+        },
+        {
+          "title": "Confirm privately",
+          "description": "The TOUR-With-Us travel team validates routing, upgrades, and payment details before final confirmation."
+        }
+      ]
+    },
+    "visualStory": {
+      "eyebrow": "Travel atmosphere",
+      "title": "Images that carry the mood of each journey.",
+      "description": "The visual rhythm is built around real destinations, warm hospitality, and calm movement so each section feels connected to the tours being sold."
+    },
+    "cta": {
+      "title": "Private travel should feel precise from the first click.",
+      "description": "Start with a signature package or send a bespoke planning request for a quieter, more personal route.",
+      "primaryAction": "View available tours",
+      "secondaryAction": "Contact TOUR-With-Us"
+    }
+  },
+  "tourCard": {
+    "from": "From",
+    "duration": "Duration",
+    "guests": "Guests",
+    "available": "Available",
+    "view": "View package"
+  },
+  "tourDetail": {
+    "back": "Back to packages",
+    "overview": "Overview",
+    "duration": "Duration",
+    "highlights": "Highlights",
+    "amenities": "Included amenities",
+    "capacity": "Private capacity",
+    "startingPrice": "Starting price",
+    "reserve": "Reserve this journey",
+    "availability": "Available for private departure",
+    "available": "Available",
+    "gallery": "Gallery",
+    "actuallyDo": "What you actually do",
+    "actuallyDoDescription": "Specific hosted moments, private access, and on-the-ground service built into this journey.",
+    "journeyRhythm": "Journey rhythm",
+    "journeyRhythmDescription": "The pacing stays structured enough to feel polished and flexible enough to protect comfort, weather windows, and local conditions.",
+    "beforeYouGo": "Before you go",
+    "beforeYouGoDescription": "Practical notes the TOUR-With-Us team validates before confirmation."
+  },
+  "booking": {
+    "title": "Request a private hold",
+    "description": "Send your preferred details. The TOUR-With-Us travel team will validate availability before payment.",
+    "guestName": "Full name",
+    "guestNamePlaceholder": "Your name",
+    "email": "Email",
+    "emailPlaceholder": "you@example.com",
+    "travelDate": "Preferred travel date",
+    "partySize": "Guests",
+    "notes": "Notes",
+    "notesPlaceholder": "Occasion, preferred pacing, dietary needs, or upgrades",
+    "submit": "Request hold",
+    "submitting": "Requesting",
+    "successMessage": "Your request is saved. TOUR-With-Us follow-up is next.",
+    "pendingTitle": "Preparing your private hold",
+    "pendingDescription": "We are securing the request details and sending them to the TOUR-With-Us travel team.",
+    "successTitle": "Your private hold request is received.",
+    "successDescription": "A TOUR-With-Us service specialist will review the itinerary, date, guest count, and routing before confirmation.",
+    "successServiceLabel": "Customer service is ready to help",
+    "successImageAlt": "Customer Service Girl Smiling",
+    "bookingReference": "Booking reference",
+    "closeSuccess": "Close",
+    "optimisticPrefix": "Preparing request for",
+    "idleMessage": "No payment is taken at this step.",
+    "errors": {
+      "generic": "We could not save the request. Please try again.",
+      "missingFields": "Please complete the required booking details.",
+      "tourUnavailable": "This tour is not currently available.",
+      "invalidPartySize": "Guest count must fit the package capacity."
+    }
+  },
+  "footer": {
+    "description": "Private luxury tours, yacht charters, cultural journeys, and hosted retreats designed with discretion.",
+    "contact": "info@tourwithus.com",
+    "rights": "All rights reserved."
+  },
+  "notFound": {
+    "title": "This journey is unavailable.",
+    "description": "The package may have moved or been removed from the current collection.",
+    "action": "Return to packages"
+  },
+  "loading": {
+    "message": "Preparing private journeys"
+  }
+}

@@ -1,0 +1,628 @@
+{
+  "tours": [
+    {
+      "id": "lx-001",
+      "slug": "private-yacht-charter-phuket",
+      "title": "Sunseeker Manhattan Private Charter",
+      "description": "An exclusive full-day voyage through the Andaman Sea with a private chef, champagne service, and secluded lagoon routing.",
+      "price": 4500,
+      "currency": "USD",
+      "duration": "8 Hours",
+      "maxCapacity": 8,
+      "location": "Phuket, Thailand",
+      "images": [
+        {
+          "url": "https://images.unsplash.com/photo-1747447724564-ee7bc64606f2?auto=format&fit=crop&w=1800&q=85",
+          "alt": "Luxury yacht cruising through clear turquoise water near Phuket"
+        },
+        {
+          "url": "https://images.unsplash.com/photo-1544148103-0773bf10d330?auto=format&fit=crop&w=1400&q=85",
+          "alt": "Elegant seafood lunch prepared for a private yacht charter"
+        }
+      ],
+      "amenities": [
+        "Private Chef",
+        "Champagne Toast",
+        "VIP Port Transfer",
+        "Snorkeling Gear"
+      ],
+      "highlights": [
+        "Private routing through hidden Andaman lagoons",
+        "Sunset dinner facing the limestone islands",
+        "Optional on-board massage therapist"
+      ],
+      "experienceDetails": [
+        {
+          "title": "Private pier arrival",
+          "description": "Begin with a VIP port transfer, yacht safety briefing, welcome drink and route confirmation based on the day’s sea conditions."
+        },
+        {
+          "title": "Hidden lagoon cruising",
+          "description": "Cruise toward quieter limestone coves for swimming, snorkeling and deck time away from crowded public boats."
+        },
+        {
+          "title": "Chef-led lunch and sunset return",
+          "description": "A private chef prepares a seafood lunch on board before the captain times the return for soft evening light."
+        }
+      ],
+      "itinerary": [
+        {
+          "day": "Morning",
+          "title": "Hotel pickup and yacht boarding",
+          "description": "Private transfer to the marina, crew introductions and a tailored route briefing before departure."
+        },
+        {
+          "day": "Midday",
+          "title": "Lagoon swim and on-board lunch",
+          "description": "Anchor near a calm cove for snorkeling and lunch service with chilled drinks on deck."
+        },
+        {
+          "day": "Golden hour",
+          "title": "Island views and port return",
+          "description": "Pause for photographs and a champagne toast before returning to Phuket by early evening."
+        }
+      ],
+      "planningNotes": [
+        {
+          "title": "Weather routing",
+          "description": "The captain may adjust island stops for comfort, visibility and safe anchoring."
+        },
+        {
+          "title": "What to bring",
+          "description": "Soft-soled shoes, swimwear, sun protection and a light cover-up are recommended."
+        }
+      ],
+      "isAvailable": true
+    },
+    {
+      "id": "lx-002",
+      "slug": "kyoto-ryokan-cultural-immersion",
+      "title": "Kyoto Ryokan Cultural Immersion",
+      "description": "A slow, deeply hosted Kyoto stay with private temple access, tea ceremony, kaiseki dining, and a restored ryokan suite.",
+      "price": 7200,
+      "currency": "USD",
+      "duration": "5 Days",
+      "maxCapacity": 6,
+      "location": "Kyoto, Japan",
+      "images": [
+        {
+          "url": "https://images.unsplash.com/photo-1528164344705-47542687000d?auto=format&fit=crop&w=1800&q=85",
+          "alt": "Historic Kyoto pagoda surrounded by trees at dusk"
+        },
+        {
+          "url": "https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?auto=format&fit=crop&w=1400&q=85",
+          "alt": "Traditional Japanese temple garden during autumn"
+        }
+      ],
+      "amenities": [
+        "Private Guide",
+        "Ryokan Suite",
+        "Kaiseki Dinner",
+        "Tea Master Session"
+      ],
+      "highlights": [
+        "After-hours temple visit with a cultural historian",
+        "Private tea ceremony in a restored townhouse",
+        "Chef-led market walk before a kaiseki dinner"
+      ],
+      "experienceDetails": [
+        {
+          "title": "Ryokan arrival and reset",
+          "description": "Settle into a restored ryokan suite with a host briefing on etiquette, bathing rituals and the week’s cultural rhythm."
+        },
+        {
+          "title": "Temple and tea access",
+          "description": "Visit quieter temple spaces with a cultural historian, then join a private tea session that explains gesture, seasonality and silence."
+        },
+        {
+          "title": "Market-to-kaiseki cooking",
+          "description": "Walk a food market with a chef before a refined kaiseki dinner built around seasonal Kyoto ingredients."
+        }
+      ],
+      "itinerary": [
+        {
+          "day": "Day 1",
+          "title": "Arrival and ryokan check-in",
+          "description": "Private arrival transfer, tea welcome and a slow evening meal at the ryokan."
+        },
+        {
+          "day": "Day 2",
+          "title": "Temple context and tea ceremony",
+          "description": "Guided temple visit, garden interpretation and a private tea master session."
+        },
+        {
+          "day": "Day 3",
+          "title": "Market walk and kaiseki dinner",
+          "description": "Chef-led ingredient walk, free afternoon and an intimate kaiseki dinner."
+        },
+        {
+          "day": "Day 4",
+          "title": "Craft studio and garden pacing",
+          "description": "Meet a local maker, visit a quiet garden and return for an unhurried ryokan evening."
+        },
+        {
+          "day": "Day 5",
+          "title": "Private departure",
+          "description": "Breakfast, luggage handling and transfer to train station or airport."
+        }
+      ],
+      "planningNotes": [
+        {
+          "title": "Cultural etiquette",
+          "description": "Socks, modest layers and quiet photography behavior are recommended for temple and ryokan settings."
+        },
+        {
+          "title": "Seasonal timing",
+          "description": "Garden and dining details shift with cherry blossom, maple and winter seasons."
+        }
+      ],
+      "isAvailable": true
+    },
+    {
+      "id": "lx-003",
+      "slug": "bali-wellness-villa-retreat",
+      "title": "Bali Wellness Villa Retreat",
+      "description": "A restorative retreat anchored by a private villa, daily spa rituals, guided movement, and chef-led Balinese cuisine.",
+      "price": 5800,
+      "currency": "USD",
+      "duration": "6 Days",
+      "maxCapacity": 10,
+      "location": "Ubud, Bali",
+      "images": [
+        {
+          "url": "https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&fit=crop&w=1800&q=85",
+          "alt": "Bali jungle landscape with tropical palms and a temple view"
+        },
+        {
+          "url": "https://images.unsplash.com/photo-1540541338287-41700207dee6?auto=format&fit=crop&w=1400&q=85",
+          "alt": "Luxury resort pool surrounded by tropical plants"
+        }
+      ],
+      "amenities": [
+        "Private Villa",
+        "Daily Spa Ritual",
+        "Yoga Pavilion",
+        "Nutrition Chef"
+      ],
+      "highlights": [
+        "Morning movement with a private wellness guide",
+        "Balinese purification ritual arranged discreetly",
+        "Quiet chef's table dinner at the villa"
+      ],
+      "experienceDetails": [
+        {
+          "title": "Villa-based wellness consult",
+          "description": "Begin with a private check-in around sleep, movement, food preferences and how restorative the pacing should be."
+        },
+        {
+          "title": "Ritual, spa and movement",
+          "description": "Move between guided yoga, spa therapies and a respectfully arranged Balinese purification experience."
+        },
+        {
+          "title": "Quiet culinary reset",
+          "description": "A nutrition-minded chef builds meals around local produce, lighter dinners and private villa service."
+        }
+      ],
+      "itinerary": [
+        {
+          "day": "Day 1",
+          "title": "Villa arrival and wellness mapping",
+          "description": "Private transfer to Ubud, villa orientation and a light welcome dinner."
+        },
+        {
+          "day": "Day 2",
+          "title": "Movement and spa ritual",
+          "description": "Morning yoga, massage therapy and a slow afternoon by the pool."
+        },
+        {
+          "day": "Day 3",
+          "title": "Purification and rice terrace walk",
+          "description": "A hosted purification ritual followed by a soft countryside walk."
+        },
+        {
+          "day": "Day 4",
+          "title": "Chef table and rest block",
+          "description": "Optional market visit, villa downtime and a chef-led private dinner."
+        },
+        {
+          "day": "Day 5",
+          "title": "Design your own pace",
+          "description": "Choose additional spa time, a gallery visit or a quiet pool day."
+        },
+        {
+          "day": "Day 6",
+          "title": "Private departure",
+          "description": "Breakfast, final treatment window and airport transfer."
+        }
+      ],
+      "planningNotes": [
+        {
+          "title": "Wellness preferences",
+          "description": "Dietary needs, treatment pressure and movement intensity are collected before arrival."
+        },
+        {
+          "title": "Temple respect",
+          "description": "Sarong use and local etiquette are handled by the host before ritual visits."
+        }
+      ],
+      "isAvailable": true
+    },
+    {
+      "id": "lx-004",
+      "slug": "amalfi-coast-yacht-culinary-week",
+      "title": "Amalfi Coast Yacht & Culinary Week",
+      "description": "A yacht-supported coastal itinerary pairing cliffside hotels, private tastings, and intimate culinary access from Capri to Ravello.",
+      "price": 9600,
+      "currency": "USD",
+      "duration": "7 Days",
+      "maxCapacity": 8,
+      "location": "Amalfi Coast, Italy",
+      "images": [
+        {
+          "url": "https://images.unsplash.com/photo-1533104816931-20fa691ff6ca?auto=format&fit=crop&w=1800&q=85",
+          "alt": "Colorful Amalfi Coast village rising above the Mediterranean Sea"
+        },
+        {
+          "url": "https://images.unsplash.com/photo-1500534623283-312aade485b7?auto=format&fit=crop&w=1400&q=85",
+          "alt": "Private boat moving across calm blue coastal water"
+        }
+      ],
+      "amenities": [
+        "Boutique Hotels",
+        "Private Tastings",
+        "Yacht Transfers",
+        "Chef Access"
+      ],
+      "highlights": [
+        "Private limoncello tasting in a family estate",
+        "Yacht transfer to Capri with a swim stop",
+        "Ravello garden dinner arranged after public hours"
+      ],
+      "experienceDetails": [
+        {
+          "title": "Coastal hotel base",
+          "description": "Settle into boutique cliffside stays selected for sea views, walkability and calm transfer access."
+        },
+        {
+          "title": "Yacht-supported movement",
+          "description": "Use the yacht for Capri routing, swim stops and scenic transfers that avoid the hardest road congestion."
+        },
+        {
+          "title": "Private culinary access",
+          "description": "Join estate tastings, kitchen introductions and an after-hours garden dinner arranged around the coast’s quieter windows."
+        }
+      ],
+      "itinerary": [
+        {
+          "day": "Day 1",
+          "title": "Arrival on the coast",
+          "description": "Private transfer, hotel check-in and a relaxed sea-view dinner."
+        },
+        {
+          "day": "Day 2",
+          "title": "Lemon estate and village walk",
+          "description": "Private limoncello tasting followed by a paced walk through a coastal village."
+        },
+        {
+          "day": "Day 3",
+          "title": "Capri by yacht",
+          "description": "Yacht transfer to Capri with a swim stop and flexible island time."
+        },
+        {
+          "day": "Day 4",
+          "title": "Chef access",
+          "description": "Meet a local kitchen team and sit down to a private tasting menu."
+        },
+        {
+          "day": "Day 5",
+          "title": "Ravello gardens",
+          "description": "Late-day garden visit and dinner after the public rush eases."
+        },
+        {
+          "day": "Day 6",
+          "title": "Open coast day",
+          "description": "Choose beach club time, ceramics shopping or a slow lunch by the water."
+        },
+        {
+          "day": "Day 7",
+          "title": "Departure",
+          "description": "Luggage handling and private transfer to Naples or onward port."
+        }
+      ],
+      "planningNotes": [
+        {
+          "title": "Sea and road timing",
+          "description": "The team may reverse route order to avoid rough water or road congestion."
+        },
+        {
+          "title": "Footwear",
+          "description": "Village stairs and garden paths make refined walking shoes more useful than formal footwear."
+        }
+      ],
+      "isAvailable": true
+    },
+    {
+      "id": "lx-005",
+      "slug": "morocco-desert-design-journey",
+      "title": "Morocco Desert Design Journey",
+      "description": "A design-led route through Marrakech and the Agafay desert, with private ateliers, riad hospitality, and a lantern-lit camp evening.",
+      "price": 6400,
+      "currency": "USD",
+      "duration": "5 Days",
+      "maxCapacity": 6,
+      "location": "Marrakech, Morocco",
+      "images": [
+        {
+          "url": "https://images.unsplash.com/photo-1509316785289-025f5b846b35?auto=format&fit=crop&w=1800&q=85",
+          "alt": "Soft desert dunes glowing in late afternoon light"
+        },
+        {
+          "url": "https://images.unsplash.com/photo-1548013146-72479768bada?auto=format&fit=crop&w=1400&q=85",
+          "alt": "Detailed arched architecture and warm-toned artisan interior"
+        }
+      ],
+      "amenities": [
+        "Riad Suite",
+        "Atelier Access",
+        "Desert Camp",
+        "Private Driver"
+      ],
+      "highlights": [
+        "Textile and ceramics atelier visits with local makers",
+        "Private hammam appointment before dinner",
+        "Lantern-lit desert supper with live acoustic music"
+      ],
+      "experienceDetails": [
+        {
+          "title": "Riad arrival and medina orientation",
+          "description": "A private driver and host ease the arrival into Marrakech before a riad welcome and medina route briefing."
+        },
+        {
+          "title": "Design-led atelier access",
+          "description": "Meet textile, ceramics and metalwork makers with time to understand process rather than only shop."
+        },
+        {
+          "title": "Desert evening",
+          "description": "Transfer to the Agafay desert for a lantern-lit dinner, acoustic music and a low-key camp atmosphere."
+        }
+      ],
+      "itinerary": [
+        {
+          "day": "Day 1",
+          "title": "Riad check-in",
+          "description": "Private airport transfer, mint tea welcome and a soft first dinner."
+        },
+        {
+          "day": "Day 2",
+          "title": "Medina and ateliers",
+          "description": "Hosted medina route with textile and ceramics introductions."
+        },
+        {
+          "day": "Day 3",
+          "title": "Garden, hammam and design sourcing",
+          "description": "Morning garden visit, private hammam and optional design sourcing support."
+        },
+        {
+          "day": "Day 4",
+          "title": "Agafay desert dinner",
+          "description": "Late-afternoon transfer to the desert for sunset, dinner and live acoustic music."
+        },
+        {
+          "day": "Day 5",
+          "title": "Departure",
+          "description": "Breakfast, final shopping window and private airport transfer."
+        }
+      ],
+      "planningNotes": [
+        {
+          "title": "Market etiquette",
+          "description": "Your host handles navigation and can assist with respectful bargaining or shipping questions."
+        },
+        {
+          "title": "Desert comfort",
+          "description": "Evenings can cool quickly; a light jacket is recommended."
+        }
+      ],
+      "isAvailable": true
+    },
+    {
+      "id": "lx-006",
+      "slug": "swiss-alpine-grand-tour",
+      "title": "Swiss Alpine Grand Tour",
+      "description": "A rail-and-helicopter alpine journey with lakefront suites, glacier viewpoints, and quiet access to celebrated mountain kitchens.",
+      "price": 11800,
+      "currency": "USD",
+      "duration": "8 Days",
+      "maxCapacity": 6,
+      "location": "Zermatt & Lake Lucerne, Switzerland",
+      "images": [
+        {
+          "url": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1800&q=85",
+          "alt": "Alpine lake and mountain village with refined travel atmosphere"
+        },
+        {
+          "url": "https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1400&q=85",
+          "alt": "Wide mountain valley with dramatic alpine peaks"
+        }
+      ],
+      "amenities": [
+        "Helicopter Segment",
+        "Lakefront Suite",
+        "Glacier Guide",
+        "Fine Dining"
+      ],
+      "highlights": [
+        "Helicopter arrival for a glacier-view aperitif",
+        "Private train compartment between alpine towns",
+        "Chef's counter dinner in a mountain dining room"
+      ],
+      "experienceDetails": [
+        {
+          "title": "Lakefront arrival",
+          "description": "Start beside Lake Lucerne with suite check-in, a gentle lakeside walk and dinner planned around arrival energy."
+        },
+        {
+          "title": "Rail and glacier perspective",
+          "description": "Use private rail compartments and a helicopter segment to connect alpine towns without losing the sense of occasion."
+        },
+        {
+          "title": "Mountain dining",
+          "description": "Meals are built around chef counters, lake views and mountain kitchens selected for atmosphere as much as precision."
+        }
+      ],
+      "itinerary": [
+        {
+          "day": "Days 1-2",
+          "title": "Lake Lucerne",
+          "description": "Private arrival, lakefront suite time, boat option and a refined first dinner."
+        },
+        {
+          "day": "Days 3-4",
+          "title": "Alpine rail",
+          "description": "Private compartment rail movement with luggage handling and scenic pacing."
+        },
+        {
+          "day": "Day 5",
+          "title": "Glacier flight",
+          "description": "Helicopter segment for a glacier-view aperitif, weather permitting."
+        },
+        {
+          "day": "Days 6-7",
+          "title": "Zermatt dining and mountain views",
+          "description": "Flexible hikes, spa time and a chef’s counter dinner."
+        },
+        {
+          "day": "Day 8",
+          "title": "Departure",
+          "description": "Private transfer and rail connection planning for the onward journey."
+        }
+      ],
+      "planningNotes": [
+        {
+          "title": "Weather dependency",
+          "description": "Helicopter and glacier moments depend on visibility and may be replaced with a premium rail or dining alternative."
+        },
+        {
+          "title": "Packing",
+          "description": "Layering, refined walking shoes and sunglasses are important even outside winter."
+        }
+      ],
+      "isAvailable": true
+    },
+    {
+      "id": "lx-007",
+      "slug": "yangon-golden-heritage-private-journey",
+      "title": "Yangon Golden Heritage Private Journey",
+      "description": "A carefully paced Yangon introduction built around Shwedagon Pagoda, colonial-era streets, Kandawgyi Lake, local markets and private host interpretation.",
+      "price": 3900,
+      "currency": "USD",
+      "duration": "4 Days",
+      "maxCapacity": 6,
+      "location": "Yangon, Myanmar",
+      "images": [
+        {
+          "url": "https://images.unsplash.com/photo-1655709307894-1fdbdbe2b373?auto=format&fit=crop&w=1800&q=85",
+          "alt": "Sunset silhouettes of Shwedagon Pagoda spires in Yangon"
+        },
+        {
+          "url": "https://images.unsplash.com/photo-1557610601-6f9750af7fb8?auto=format&fit=crop&w=1400&q=85",
+          "alt": "Yangon skyline with Shwedagon Pagoda at dawn"
+        },
+        {
+          "url": "https://images.unsplash.com/photo-1559116865-2826a53cacb8?auto=format&fit=crop&w=1400&q=85",
+          "alt": "Shwedagon Pagoda illuminated at night in Yangon"
+        }
+      ],
+      "amenities": [
+        "Private Host",
+        "VIP Vehicle",
+        "Temple Etiquette Briefing",
+        "Safety-Vetted Routing"
+      ],
+      "highlights": [
+        "Late-afternoon Shwedagon Pagoda visit timed for golden light",
+        "Downtown colonial architecture and Sule Pagoda context",
+        "Kandawgyi Lake sunset with Karaweik Palace views"
+      ],
+      "experienceDetails": [
+        {
+          "title": "Shwedagon with context",
+          "description": "Visit Yangon’s defining Buddhist landmark with guidance on barefoot temple etiquette, clockwise movement and local offering customs."
+        },
+        {
+          "title": "Downtown heritage walk",
+          "description": "Explore Sule Pagoda surroundings, colonial-era streets and the city’s layered commercial history with a private host."
+        },
+        {
+          "title": "Lake, market and local rhythm",
+          "description": "Pair Kandawgyi Lake views with Bogyoke market time and a flexible street-level introduction to Yangon’s everyday pace."
+        }
+      ],
+      "itinerary": [
+        {
+          "day": "Day 1",
+          "title": "Arrival and quiet orientation",
+          "description": "Private airport transfer, hotel check-in and a host briefing on local conditions, etiquette and route timing."
+        },
+        {
+          "day": "Day 2",
+          "title": "Shwedagon and Kandawgyi Lake",
+          "description": "Late-afternoon Shwedagon visit, time for offerings and photography, then sunset near Kandawgyi Lake and Karaweik Palace."
+        },
+        {
+          "day": "Day 3",
+          "title": "Downtown architecture and market life",
+          "description": "Hosted downtown route around Sule Pagoda, colonial facades, tea stops and Bogyoke Aung San Market when open."
+        },
+        {
+          "day": "Day 4",
+          "title": "Flexible departure",
+          "description": "Optional short local visit, luggage handling and private airport transfer."
+        }
+      ],
+      "planningNotes": [
+        {
+          "title": "Operating condition",
+          "description": "Departure confirmation requires current travel advisory review, ground partner validation and suitable insurance coverage."
+        },
+        {
+          "title": "Temple etiquette",
+          "description": "Shoulders and knees should be covered; footwear and socks are removed inside Buddhist temple compounds."
+        },
+        {
+          "title": "Market timing",
+          "description": "Bogyoke Aung San Market and some downtown stops may shift for opening days, local events or security conditions."
+        }
+      ],
+      "availabilityLabel": "Conditional",
+      "availabilityNote": "Available only after current travel advisory and local operating-condition review.",
+      "isAvailable": true
+    }
+  ],
+  "bookings": [
+    {
+      "id": "bk-c4d51b57",
+      "tourId": "lx-007",
+      "tourSlug": "yangon-golden-heritage-private-journey",
+      "guestName": "aye myinthtet",
+      "email": "ayemyinthtet.meta.world@gmail.com",
+      "travelDate": "2026-05-23",
+      "partySize": 2,
+      "notes": "",
+      "status": "pending",
+      "createdAt": "2026-05-07T08:40:25.100Z"
+    },
+    {
+      "id": "bk-1ee31edc",
+      "tourId": "lx-004",
+      "tourSlug": "amalfi-coast-yacht-culinary-week",
+      "guestName": "aye myinthtet",
+      "email": "ayemyinthtet.meta.world@gmail.com",
+      "travelDate": "2026-05-08",
+      "partySize": 2,
+      "notes": "a",
+      "status": "pending",
+      "createdAt": "2026-05-07T07:57:05.806Z"
+    }
+  ]
+}
