@@ -45,6 +45,7 @@ The interface uses a luxury editorial style: large photography, serif display he
 - Tailwind CSS 4
 - `next-intl` for internationalization
 - `lowdb` for JSON-first local data storage
+- Postgres for persistent deployed booking requests
 - Lenis for smooth scrolling and anchor navigation
 - Framer Motion for section-by-section entrance and image motion
 - Lucide React for icons
@@ -64,7 +65,20 @@ The interface uses a luxury editorial style: large photography, serif display he
 3. Detail pages fetch data through `/api/tours/[slug]`.
 4. Booking requests submit through a Server Action.
 5. The Server Action posts to `/api/bookings`.
-6. API routes validate data, write to `data/db.json` with `lowdb`, and return the standard `ApiResponse<T>` shape.
+6. API routes validate data and return the standard `ApiResponse<T>` shape.
+7. Local development writes bookings to `data/db.json`; deployed Vercel environments write bookings to Postgres when `DATABASE_URL` or `POSTGRES_URL` is configured.
+
+## Deployed Booking Storage
+
+`data/db.json` is only a local development database. Vercel Functions run with a read-only project filesystem, so deployed booking requests need persistent storage outside the repository.
+
+For Vercel:
+
+1. Create a Postgres database from Vercel Marketplace, Neon, Supabase, or another hosted Postgres provider.
+2. Add the connection string to the Vercel project as `DATABASE_URL` or `POSTGRES_URL`.
+3. Redeploy the app.
+
+The `/api/bookings` route creates the `bookings` table automatically on the first deployed booking request.
 
 ## Development
 

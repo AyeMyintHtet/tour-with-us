@@ -2,6 +2,8 @@
 
 `data/db.json` is the current local database. It must stay aligned with `types/tour.ts` and should only be read or written through route handlers or Server Actions.
 
+On Vercel, booking writes use Postgres instead of `data/db.json` because the deployed filesystem is read-only. Configure `DATABASE_URL` or `POSTGRES_URL` to enable persistent deployed bookings.
+
 ## Tour
 
 ```ts
@@ -60,4 +62,23 @@ export interface Booking {
   status: BookingStatus;
   createdAt: string;
 }
+```
+
+## Deployed Booking Table
+
+The `/api/bookings` route creates this Postgres table automatically when deployed storage is configured:
+
+```sql
+CREATE TABLE IF NOT EXISTS bookings (
+  id text PRIMARY KEY,
+  tour_id text NOT NULL,
+  tour_slug text NOT NULL,
+  guest_name text NOT NULL,
+  email text NOT NULL,
+  travel_date text NOT NULL,
+  party_size integer NOT NULL,
+  notes text NOT NULL,
+  status text NOT NULL,
+  created_at timestamptz NOT NULL
+);
 ```

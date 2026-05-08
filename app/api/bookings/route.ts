@@ -1,8 +1,11 @@
 import type { NextRequest, NextResponse } from "next/server";
 import { errorResponse, successResponse } from "@/lib/api-response";
+import { BookingStorageConfigurationError, saveBooking } from "@/lib/booking-storage";
 import { getDatabase } from "@/lib/db";
 import type { ApiResponse } from "@/types/api";
 import type { Booking, BookingRequest } from "@/types/tour";
+
+export const runtime = "nodejs";
 
 function isBookingPayload(payload: unknown): payload is BookingRequest {
   if (!payload || typeof payload !== "object") {
@@ -62,11 +65,20 @@ export async function POST(request: NextRequest): Promise<NextResponse<ApiRespon
       createdAt: new Date().toISOString()
     };
 
-    database.data.bookings.unshift(booking);
-    await database.write();
+    await saveBooking(booking);
 
     return successResponse<Booking>(booking, { status: 201 });
-  } catch {
+  } catch (error) {
+    console.error("Booking create failed", error);
+
+    if (error instanceof BookingStorageConfigurationError) {
+      return errorResponse<Booking>(
+        "Booking storage is not configured for this deployment.",
+        500,
+        "BOOKING_STORAGE_NOT_CONFIGURED"
+      );
+    }
+
     return errorResponse<Booking>("Unable to save this booking request.", 500, "BOOKING_CREATE_FAILED");
   }
 }

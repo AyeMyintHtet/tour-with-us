@@ -172,7 +172,8 @@
       "generic": "We could not save the request. Please try again.",
       "missingFields": "Please complete the required booking details.",
       "tourUnavailable": "This tour is not currently available.",
-      "invalidPartySize": "Guest count must fit the package capacity."
+      "invalidPartySize": "Guest count must fit the package capacity.",
+      "storageUnavailable": "Online booking storage is not connected yet. Please contact TOUR-With-Us directly."
     }
   },
   "footer": {

@@ -22,6 +22,10 @@ function mapErrorCodeToMessageKey(code?: string): string {
     return "errors.invalidPartySize";
   }
 
+  if (code === "BOOKING_STORAGE_NOT_CONFIGURED") {
+    return "errors.storageUnavailable";
+  }
+
   return "errors.generic";
 }
 

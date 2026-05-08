@@ -25,7 +25,8 @@ export interface ApiResponse<T = unknown> {
 ```
 
 ## 3. Database Strategy: JSON-First via API
-* **Local Storage:** We currently utilize a local JSON structure for all tour and booking data to prioritize rapid UI/UX iteration, with a planned future migration to Supabase (PostgreSQL).
+* **Local Storage:** We currently utilize a local JSON structure for tour data and local booking data to prioritize rapid UI/UX iteration.
+* **Deployed Booking Storage:** Production booking writes must use external Postgres storage through the booking API; Vercel deployments must not rely on writing to repository files.
 * **Database Library:** Use `lowdb` for all JSON operations.
 * **Encapsulation:** The `lowdb` instance must ONLY be imported and executed inside the `/api` route handlers or Next.js Server Actions. Client components fetch this data via standard `fetch` calls.
 * **Data Integrity:** Even in JSON format, all entries must strictly follow the defined domain interfaces (e.g., `Tour`, `Booking`).

@@ -601,6 +601,18 @@
   ],
   "bookings": [
     {
+      "id": "bk-2ad8d70d",
+      "tourId": "lx-001",
+      "tourSlug": "private-yacht-charter-phuket",
+      "guestName": "aye myinthtet",
+      "email": "ayemyinthtet.meta.world@gmail.com",
+      "travelDate": "2026-05-08",
+      "partySize": 2,
+      "notes": "dd",
+      "status": "pending",
+      "createdAt": "2026-05-08T06:32:05.471Z"
+    },
+    {
       "id": "bk-c4d51b57",
       "tourId": "lx-007",
       "tourSlug": "yangon-golden-heritage-private-journey",
